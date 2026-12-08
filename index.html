@@ -1104,6 +1104,114 @@ html body #lobbyHomeView .srow4 .sbox .sval{
 }
 
 </style>
+
+<style id="video-inspired-royal-theme">
+/* Video-inspired Royal Bingo skin: blue game room, light-blue panels and purple dock.
+   Presentation only: existing game, wallet, API and Telegram handlers remain unchanged. */
+:root{
+  --bg:#07598e;--card:#b9d9e8;--card2:#dcecf4;--el:#8ebbd4;
+  --bd:rgba(9,48,91,.22);--bdg:rgba(255,211,55,.8);
+  --txt:#102a4b;--mut:#345b78;--dim:#52728a;
+  --gold:#f6c928;--gold2:#ffe04a;--ggrad:linear-gradient(135deg,#f7d64b,#ffef91,#eab308);
+  --em:#168b65;--egrad:linear-gradient(135deg,#20b987,#087d61);
+  --nav:rgba(8,76,128,.97);--sh:0 5px 14px rgba(0,27,66,.18);
+}
+html,body{background:#07598e;color:#f8fbff}
+body{background:linear-gradient(180deg,#0b659b 0%,#07558a 55%,#064875 100%)}
+.app{max-width:480px;background:transparent;padding-bottom:82px}
+.hero-banner.royal-logo-hero{display:none!important}
+.hdr{position:sticky;top:0;background:linear-gradient(110deg,#07558d,#0b6b9e);border-bottom:1px solid rgba(255,255,255,.18);padding:7px 11px;min-height:62px}
+.brand{gap:7px}
+.brand .badge{width:42px!important;height:42px!important;min-width:42px!important;flex:0 0 42px!important;border-radius:50%!important;border:2px solid #f5d34d!important;box-shadow:0 2px 9px #002b55!important}
+.btitle{font-size:14px;color:#ffdf4e;letter-spacing:.4px}
+.live-pill{background:rgba(10,40,86,.55);color:#a7f3d0;border-color:rgba(167,243,208,.45)}
+.hact{gap:6px}
+.ibtn{background:#17234e;color:#fff;border:1px solid rgba(255,255,255,.25)}
+.wchip{background:#20204f;color:#fff;border:0;padding:8px 12px}
+.coin{background:#f6d34e;color:#24304b}
+.tab{padding:8px 8px 16px}
+.casino-hero{background:linear-gradient(125deg,#b9d7e8,#8ebbd7);border:1px solid rgba(255,255,255,.45);border-radius:15px;padding:12px;margin-bottom:9px;color:#102b4b;box-shadow:0 5px 14px rgba(0,25,65,.2)}
+.casino-kicker,.casino-caption{color:#315c7b}
+.casino-headline{color:#14375c;font-size:20px}
+.casino-headline em{color:#8c6511}
+.casino-crown{color:#e5b91d;text-shadow:0 2px 4px #fff}
+.casino-balance{background:rgba(255,255,255,.55);border:1px solid rgba(20,62,105,.15);border-radius:10px;padding:8px 10px}
+.casino-balance-label{color:#42627b}
+.casino-balance-value{color:#12345a}
+.casino-actions{gap:6px}
+.casino-actions button{background:#1b2b5b;color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:8px 5px}
+.sbox{background:#c7e1ee;border:1px solid rgba(8,59,100,.18);box-shadow:0 3px 8px rgba(0,30,70,.12);color:#173654}
+.slbl{color:#42647d}
+.sval{color:#173654}
+.c-gold{color:#916b00!important}
+.c-em{color:#087d5b!important}
+.c-blue{color:#145d9c!important}
+.status-banner{background:rgba(213,237,248,.95);border:1px solid rgba(255,255,255,.5);color:#174d78}
+.status-banner.counting{background:#fff0b5;color:#735000}
+.tier-head{color:#fff;text-shadow:0 1px 2px #003b66}
+.tier-list{gap:8px}
+.tier-card{background:linear-gradient(110deg,#b8d8e8,#d8eaf3);border:1px solid rgba(255,255,255,.45);border-radius:12px;box-shadow:0 4px 10px rgba(0,25,65,.2);color:#173654}
+.tier-card.active{border:2px solid #f4d24d}
+.tier-info strong{color:#173654}
+.tier-info span,.tier-stats{color:#41637c}
+.tier-coin{background:#1e3d72;color:#ffdf4e}
+.tier-join{background:#202052;color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:8px}
+.picker-room-head{background:linear-gradient(110deg,#b8d8e8,#dcecf4);border:1px solid rgba(255,255,255,.5);border-radius:12px;color:#15385a}
+.picker-room-head small{color:#41637c}
+.picker-back{background:#1c2c59;color:#fff}
+.picker-wallet{background:#fff;color:#173654}
+.picker-tools{color:#fff}
+.picker-auto,.qbtn{background:#202052;color:#fff;border:1px solid rgba(255,255,255,.25)}
+.scnt{color:#fff}
+.leg{color:#eaf6ff}
+.gwrap{background:#b9d9e8;border:1px solid rgba(255,255,255,.5);border-radius:12px}
+.cgrid{grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
+.gnum{background:linear-gradient(145deg,#4e91e7,#2468bd);border:1px solid rgba(255,255,255,.3);border-radius:7px;color:#fff;font-size:12px;box-shadow:0 2px 3px rgba(0,35,85,.18)}
+.gnum.taken{background:#a9c8da;color:#6b8292;border-color:#9ab8ca}
+.gnum.sel,.gnum.optimistic-sel{background:linear-gradient(145deg,#15966c,#087653);color:#fff;border-color:#8af0c6}
+.pstrip{margin-top:8px}
+.mboard{background:#b9d9e8;border-color:#8ebbd4}
+.mbh{background:#244b83;color:#fff}
+.mcell{background:#eaf4f8;color:#183b5b}
+.playlay{grid-template-columns:minmax(0,42%) minmax(0,1fr);gap:7px}
+.mstr{background:#b9d9e8;border:1px solid rgba(255,255,255,.5);padding:6px 5px}
+.ch{border-radius:50%;font-size:11px}
+.mstgrid{gap:3px}
+.mn{background:#243b70;color:#eaf6ff;border-radius:5px;padding:5px 0;font-size:11px}
+.mn.cal{background:#16885f;color:#fff}
+.mn.lat{background:#e9c53b;color:#13294a}
+.pright{gap:7px}
+.cstage{background:linear-gradient(145deg,#d7eaf3,#a9ccdf);border:1px solid rgba(255,255,255,.55);border-radius:13px;padding:8px;grid-template-columns:minmax(0,1fr) 42px}
+.sttl{color:#315b78}
+.ball{width:min(76px,18vw);height:min(76px,18vw);font-size:22px;border:5px solid rgba(255,255,255,.85);box-shadow:0 3px 10px rgba(0,35,80,.25)}
+.pball{width:34px;height:34px}
+.acards{gap:7px;max-height:52vh}
+.pcard{background:#c5dfec;border:1px solid rgba(255,255,255,.55);border-radius:12px;padding:6px}
+.ptop{color:#244a79}
+.pgrid{gap:3px}
+.pc{background:#f7fbfd;color:#152f4c;border:1px solid #c5d9e5;border-radius:5px}
+.pc.fr{background:#2456a0;color:#fff}
+.pc.mk{background:#20a875;color:#fff;border-color:#9af0c8}
+.bnav{background:#38245f;border-top:1px solid rgba(255,255,255,.2);box-shadow:0 -5px 18px rgba(0,20,55,.25)}
+.nbtn{color:#c9bde5}
+.nbtn.on{color:#ffe45c}
+.ni{font-size:20px}
+.scard,.wsub,.abox{background:#c7e1ee;color:#173654;border-color:rgba(10,58,100,.2)}
+.shd{color:#173654}
+.rinp,.msgbox{background:#eef7fb;color:#153654;border-color:#9dbed1}
+.btnp{background:#24376d;color:#fff}
+.btnd{background:linear-gradient(135deg,#179b71,#087c5a)}
+.btnw{background:linear-gradient(135deg,#f5d34a,#eab308);color:#263451}
+@media(max-width:390px){
+ .playlay{grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:5px}
+ .mstr{padding:5px 4px}
+ .mn{font-size:10px;padding:4px 0}
+ .cstage{grid-template-columns:minmax(0,1fr) 35px;padding:6px}
+ .pgrid{gap:2px}
+ .pc{font-size:9px}
+ .tier-card{padding:9px}
+}
+</style>
 </head>
 <body>
 <div id="toast" class="toast"></div>
